@@ -1,0 +1,28 @@
+{
+  "id": "legenda-tipos-de-tarefa",
+  "nome": "Legenda dos tipos de tarefa",
+  "descricao": "Consulta os emojis de tipos de trabalho e aplica o padrão de títulos de tarefas da Viskoo.",
+  "icone": "🏷️",
+  "aparece_em": [
+    "chat"
+  ],
+  "entradas": [
+    {
+      "id": "contexto",
+      "tipo": "texto_longo",
+      "rotulo": "Quer consultar a legenda ou classificar alguma tarefa?",
+      "obrigatorio": false,
+      "origem": "pergunta"
+    }
+  ],
+  "perguntas_ia": false,
+  "materiais": false,
+  "modo": "texto",
+  "nivel": "padrao",
+  "saidas": [
+    {
+      "tipo": "texto"
+    }
+  ],
+  "teto_usd": 1
+}
