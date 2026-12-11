@@ -1,0 +1,28 @@
+{
+  "id": "gestao-de-anuncios",
+  "nome": "Gestão de anúncios",
+  "descricao": "Orienta a operação de Meta Ads e Google Ads com orçamento diário, projeção mensal e conferência antes e depois da publicação.",
+  "icone": "📣",
+  "aparece_em": [
+    "chat"
+  ],
+  "entradas": [
+    {
+      "id": "contexto",
+      "tipo": "texto_longo",
+      "rotulo": "Qual cliente, plataforma, objetivo, verba aprovada e período de veiculação?",
+      "obrigatorio": false,
+      "origem": "pergunta"
+    }
+  ],
+  "perguntas_ia": false,
+  "materiais": false,
+  "modo": "texto",
+  "nivel": "padrao",
+  "saidas": [
+    {
+      "tipo": "texto"
+    }
+  ],
+  "teto_usd": 1
+}
