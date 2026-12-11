@@ -19,6 +19,7 @@ ata-reuniao/            (cada skill: uma pasta na raiz, com o mesmo nome do id)
 | `roteiro-reels/` | 🎥 Roteiros de Reels (orgânico) | texto | post, cliente, tarefa, chat |
 | `reel-video/` | 🎬 Reel em vídeo: roteiro e edição | agente | post, cliente, tarefa, chat |
 | `conteudo-redes-sociais/` | 🖼️ Artes para redes sociais | agente | post, cliente, tarefa, chat |
+| `regra-expedicao-de-saida/` | (regra, sem botão) | todos | vale para todo agente: arquivo final vai para `saida/ano/mês/semana` no Google Drive |
 
 `roteiro-reels` × `reel-video`: o primeiro é rápido e barato (texto), vários roteiros orgânicos de locução no método
 gancho, desenvolvimento e fechamento. O segundo usa o template "Espelho Local" (8 blocos, teleprompter, shot list,
