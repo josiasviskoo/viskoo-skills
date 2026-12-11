@@ -1,0 +1,28 @@
+{
+  "id": "planejar-o-dia",
+  "nome": "Planejar o dia",
+  "descricao": "Guia a revisão diária de urgentes, tarefas de hoje, avisos, atrasadas, status dos projetos e resumo.",
+  "icone": "🗓️",
+  "aparece_em": [
+    "chat"
+  ],
+  "entradas": [
+    {
+      "id": "contexto",
+      "tipo": "texto_longo",
+      "rotulo": "O que aparece na etapa atual?",
+      "obrigatorio": false,
+      "origem": "pergunta"
+    }
+  ],
+  "perguntas_ia": false,
+  "materiais": false,
+  "modo": "texto",
+  "nivel": "padrao",
+  "saidas": [
+    {
+      "tipo": "texto"
+    }
+  ],
+  "teto_usd": 1
+}
