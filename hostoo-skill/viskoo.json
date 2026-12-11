@@ -1,0 +1,37 @@
+{
+  "id": "hostoo-skill",
+  "nome": "Consultar hospedagem na Hostoo",
+  "descricao": "Orienta consultas e diagnósticos no painel Hostoo e separa consulta de ações que precisam de autorização.",
+  "icone": "🖥️",
+  "aparece_em": [
+    "projeto",
+    "tarefa",
+    "chat"
+  ],
+  "entradas": [
+    {
+      "id": "pedido",
+      "tipo": "texto_longo",
+      "rotulo": "O que você quer consultar ou diagnosticar?",
+      "obrigatorio": true,
+      "origem": "pergunta"
+    },
+    {
+      "id": "dominio",
+      "tipo": "texto",
+      "rotulo": "Domínio da hospedagem",
+      "obrigatorio": false,
+      "origem": "pergunta"
+    }
+  ],
+  "perguntas_ia": false,
+  "materiais": false,
+  "modo": "texto",
+  "nivel": "padrao",
+  "saidas": [
+    {
+      "tipo": "texto"
+    }
+  ],
+  "teto_usd": 1
+}
