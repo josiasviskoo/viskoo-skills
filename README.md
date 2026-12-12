@@ -27,6 +27,9 @@ ata-reuniao/            (cada skill: uma pasta na raiz, com o mesmo nome do id)
 | [POP Automações](pop-automacoes/README.md) | `pop-automacoes` | Reservado |
 | [POP Agentes IA](pop-agentes-ia/README.md) | `pop-agentes-ia` | Reservado |
 | [POP SEO/GEO](pop-seo-geo/README.md) | `pop-seo-geo` | Reservado |
+| [POP Apps](pop-apps/README.md) | `pop-apps` | Reservado |
+| [POP Ebook](pop-ebook/README.md) | `pop-ebook` | Reservado |
+| [POP Vídeo Orgânico](pop-video-organico/README.md) | `pop-video-organico` | Reservado |
 
 Os POPs são documentação de produto. Não têm `viskoo.json` e não viram botões novos. As skills de execução abaixo mantêm seus nomes, caminhos e IDs para que os atalhos já existentes continuem funcionando.
 
