@@ -1,6 +1,6 @@
 # Skills da plataforma Viskoo IA
 
-Repositório **privado**. Cada pasta é uma skill: a plataforma lê este repositório e transforma cada skill num botão
+Repositório **privado**. Além dos POPs de produto, este repositório guarda as skills de execução. A plataforma transforma cada skill com manifesto num botão
 no lugar certo (transcrição, cliente, tarefa, post ou chat). O cliente nunca vê este repositório.
 
 ```
@@ -9,6 +9,26 @@ ata-reuniao/            (cada skill: uma pasta na raiz, com o mesmo nome do id)
   SKILL.md         ← o processo (o que a IA segue)
   referencias/     ← opcional: outros .md que entram junto (modelos, exemplos)
 ```
+
+## POPs de produto
+
+**POP** = Procedimento de Operação Padrão de Produto. A pasta usa `pop-<produto>`, em minúsculas, sem acentos e com hífen. O título mantém a grafia normal. **Conteúdo** é o nome de Social Media; **Anúncios** é o nome de Tráfego Pago. O Calendário Editorial fica separado, embora faça parte de Conteúdo.
+
+| POP | Pasta | Escopo ou situação |
+|---|---|---|
+| [POP Conteúdo](pop-conteudo/README.md) | `pop-conteudo` | Social Media (orgânico estático) |
+| [POP Anúncios](pop-anuncios/README.md) | `pop-anuncios` | Tráfego Pago |
+| [POP Calendário Editorial](pop-calendario-editorial/README.md) | `pop-calendario-editorial` | Planejamento de Conteúdo, com operação própria |
+| [POP Site](pop-site/README.md) | `pop-site` | Reservado |
+| [POP Landing Page](pop-landing-page/README.md) | `pop-landing-page` | Reservado |
+| [POP Loja Virtual](pop-loja-virtual/README.md) | `pop-loja-virtual` | Reservado |
+| [POP Hospedagem Web](pop-hospedagem-web/README.md) | `pop-hospedagem-web` | Reservado |
+| [POP Branding](pop-branding/README.md) | `pop-branding` | Reservado |
+| [POP Automações](pop-automacoes/README.md) | `pop-automacoes` | Reservado |
+| [POP Agentes IA](pop-agentes-ia/README.md) | `pop-agentes-ia` | Reservado |
+| [POP SEO/GEO](pop-seo-geo/README.md) | `pop-seo-geo` | Reservado |
+
+Os POPs são documentação de produto. Não têm `viskoo.json` e não viram botões novos. As skills de execução abaixo mantêm seus nomes, caminhos e IDs para que os atalhos já existentes continuem funcionando.
 
 ## Catálogo
 
